@@ -2,3 +2,6 @@ streamlit
 langchain-google-genai
 python-dotenv
 pypdf
+pandas
+reportlab
+langgraph
