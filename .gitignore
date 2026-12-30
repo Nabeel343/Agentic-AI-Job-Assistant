@@ -1,5 +1,4 @@
-
-.env
-venv/
-__pycache__/
-*.pyc
+- .env (Gemini API key)
+- venv/
+- __pycache__/
+- *.pyc
