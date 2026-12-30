@@ -38,7 +38,7 @@ if uploaded_file is not None:
 
         if st.button("Analyse My Resume with AI"):
 
-            api_key = os.getenv("GOOGLE_API_KEY")
+            api_key = st.secrets.get("GOOGLE_API_KEY") or os.getenv("GOOGLE_API_KEY")
 
             if not api_key:
                 st.error("Please add your Gemini API key to the .env file.")
